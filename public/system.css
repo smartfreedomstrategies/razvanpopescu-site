@@ -42,8 +42,6 @@ body .mast-row .brand{flex-shrink:0}
  body :is(a.head-book,a.btn,button.step-forward,button.crew-confirm,dialog button[autofocus]){--rp-action:.94rem;padding:.7em .78em!important}
 }
 @media(max-width:580px){
- body .mast .mast-row .brand__name{display:none}
- body .mast .mast-row .monogram{border:0;padding:0}
  body .mast .mast-row{gap:4px;width:calc(100% - 1.25rem)}
 }
 @media(max-width:365px){body .mast .mast-row{width:calc(100% - 12px);gap:2px}}
@@ -56,4 +54,25 @@ body :is(a.head-book,a.btn[href*="/form/ai-first-scorecard"],a.btn[href*="/form/
  body .mast-row>nav>a:first-child{min-width:5.7em}
  body .mast-row>nav>a:nth-child(2){min-width:9.6em}
  body .mast-row>nav>a:nth-child(3){min-width:4.7em}
+}
+/* Keep the full identity and every navigation action within reach. */
+@media(max-width:620px){
+ body .mast .mast-row{width:calc(100% - 20px);gap:clamp(2px,1vw,6px);display:flex;flex-wrap:nowrap}
+ body .mast .brand{gap:7px;min-width:0}
+ body .mast .brand .brand__name{display:block;font-size:clamp(1rem,4.1vw,1.25rem);line-height:1.13}
+ body .mast .brand .monogram{border-right:1px solid currentColor;padding-right:7px;font-size:1.35rem}
+ body .mast .language,body .mast .phone-nav{flex:none}
+ body .mast .language{font-size:.875rem}
+ body .mast a.head-book{font-size:.875rem!important;min-width:0;min-height:44px!important;flex:0 0 8.65em;line-height:1.15!important;padding:.5em .4em!important}
+ body .mast a.head-book svg{display:none!important}
+}
+@media(max-width:386px){
+ body .mast .brand .brand__name{white-space:normal;width:min-content}
+ body .mast .mast-row{width:calc(100% - 14px);gap:2px}
+ body .mast a.head-book{flex-basis:clamp(5.85em,calc(100vw - 214px),8.65em);text-wrap:balance}
+}
+@media(min-width:370px) and (max-width:386px){
+ body .mast .brand .brand__name{white-space:nowrap;width:auto;font-size:.96rem}
+ body .mast .brand{gap:5px}
+ body .mast .brand .monogram{padding-right:5px}
 }
