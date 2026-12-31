@@ -1,0 +1,59 @@
+/* One contract for both languages. Components can change layout, never the action palette. */
+:root{--rp-ink:#101d2d;--rp-accent:#a34c00;--rp-paper:#fff6e6;--rp-focus:#ffbd58;--rp-radius:8px;--rp-action:clamp(1rem,1.22vw,1.16rem)}
+body :is(a.head-book,a.btn,button.step-forward,button.crew-confirm,dialog button[autofocus]){
+ font:700 var(--rp-action)/1.32 var(--font-sans)!important;letter-spacing:normal!important;text-align:center!important;
+ box-sizing:border-box!important;min-height:48px!important;max-width:100%;padding:.68em 1em!important;
+ color:white!important;background:var(--rp-ink)!important;border:1px solid var(--rp-ink)!important;
+ border-radius:var(--rp-radius)!important;box-shadow:none!important;text-decoration:none!important;
+ gap:.5em!important;align-items:center;justify-content:center;transform:none!important;transition:none!important;
+}
+body :is(a.head-book,a.btn,button.step-forward,button.crew-confirm,dialog button[autofocus]):is(:hover,:focus-visible){
+ color:white!important;background:var(--rp-accent)!important;border-color:var(--rp-accent)!important
+}
+body :is(a.head-book,a.btn,button.step-forward,button.crew-confirm,dialog button[autofocus]):active{background:var(--rp-ink)!important;border-color:var(--rp-ink)!important}
+body :is(a.head-book,a.btn,button.step-forward,button.crew-confirm,dialog button[autofocus]) svg{width:1.12em!important;height:1.12em!important;translate:none!important;flex:none}
+body :is(a,button,summary,input,select,textarea):focus-visible{outline:3px solid var(--rp-ink)!important;outline-offset:3px!important;box-shadow:0 0 0 4px var(--rp-focus),0 0 0 7px var(--rp-paper)!important}
+body main a.talk,body main a.skip-to-example{color:var(--nav-detail,var(--rp-accent))!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:.22em!important}
+body main a:is(.talk,.skip-to-example):hover{text-decoration-thickness:2px!important}
+body main button[aria-pressed]:not(.clue-controls button){font-family:var(--font-sans)!important;font-weight:700!important;min-height:44px}
+body main button[aria-pressed=true]:not(.clue-controls button){color:var(--nav-detail,var(--rp-accent))!important;border-bottom-color:currentColor!important}
+.mast .language{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;color:var(--nav-ink);text-decoration:underline;text-underline-offset:.25em;font:700 1rem/1.1 var(--font-sans)}
+.mast .language:hover{color:var(--nav-detail)}
+.mast .mast-row{gap:clamp(.65rem,1.7vw,2rem)}
+.mast .mast-row>nav{gap:clamp(.85rem,2vw,2rem)}
+.mast-row .language{margin-left:auto}
+.mast-row>.brand{margin-inline-end:auto}
+.mast:has(.phone-nav[open]) .head-book{border-color:white!important}
+body .frontispiece h1{font-size:calc(var(--stage)*.058);line-height:1.05}
+body .first-flight{top:calc(var(--start) + var(--stage)*.145);left:48%;width:11%}
+body .mast-row .brand{flex-shrink:0}
+@media(min-width:1001px) and (max-width:1170px){
+ body .mast .mast-row{flex-wrap:nowrap;gap:1.2vw}
+ body .mast .mast-row>nav{gap:1.6vw}
+}
+@media(max-width:1000px){
+ body .mast .mast-row{display:flex;gap:.5rem;flex-wrap:nowrap;width:calc(100% - 1.5rem)}
+ .mast-row>.brand{margin-inline-end:auto}
+ .mast .mast-row>.language{margin-inline-start:auto}
+}
+@media(max-width:760px){
+ body .frontispiece h1{font-size:min(9.4vw,4.2rem)}
+ body .first-flight{top:auto;bottom:min(37vw,154px);width:min(22vw,112px);left:-1%}
+ body :is(a.head-book,a.btn,button.step-forward,button.crew-confirm,dialog button[autofocus]){--rp-action:.94rem;padding:.7em .78em!important}
+}
+@media(max-width:580px){
+ body .mast .mast-row .brand__name{display:none}
+ body .mast .mast-row .monogram{border:0;padding:0}
+ body .mast .mast-row{gap:4px;width:calc(100% - 1.25rem)}
+}
+@media(max-width:365px){body .mast .mast-row{width:calc(100% - 12px);gap:2px}}
+body :is(a.head-book,a.btn){display:inline-flex!important;white-space:normal!important}
+body :is(a.head-book,a.btn) svg{display:block!important;transform:none!important}
+body :is(a.head-book,a.btn)::after{content:none!important}
+body :is(a.head-book,a.btn[href*="/form/ai-first-scorecard"],a.btn[href*="/form/cat-de-bine-folosesti-ai"]){min-width:11.35em}
+@media(min-width:1001px){
+ body .mast-row>nav>a{text-align:center}
+ body .mast-row>nav>a:first-child{min-width:5.7em}
+ body .mast-row>nav>a:nth-child(2){min-width:9.6em}
+ body .mast-row>nav>a:nth-child(3){min-width:4.7em}
+}

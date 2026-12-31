@@ -1,0 +1,39 @@
+{
+  "name": "Răzvan Popescu · Business [Re]wiring",
+  "url": "https://razvanpopescu.com/",
+  "description": "Răzvan Popescu is a creator, entrepreneur and AI strategy consultant for business owners. He started building websites in Romania in 2004 and has worked in Romania and Australia.",
+  "category": "AI strategy for business owners",
+  "offers": [
+    {
+      "name": "Free intro call",
+      "minutes": 30,
+      "url": "https://start.razvanpopescu.com/call/intro"
+    },
+    {
+      "name": "Practical workshop",
+      "availability": "Pilot by enquiry",
+      "url": "https://razvanpopescu.com/contact/#atelier"
+    }
+  ],
+  "applications": [
+    {
+      "name": "AI strategy session",
+      "minutes": 90,
+      "price": 250,
+      "currency": "EUR",
+      "paymentMode": "manual",
+      "bookingMode": "eden",
+      "bookingAfterPaymentConfirmation": true,
+      "url": "https://razvanpopescu.com/ai-strategy-session/",
+      "availability": "Enquiries only. Paid bookings are closed.",
+      "delivery": "A seven-day test and a 90-day plan within two working days of the session.",
+      "privateAccess": "12 months"
+    }
+  ],
+  "method": "REWIRE",
+  "scorecard": "https://start.razvanpopescu.com/form/ai-first-scorecard",
+  "languages": [
+    "English",
+    "Romanian"
+  ]
+}

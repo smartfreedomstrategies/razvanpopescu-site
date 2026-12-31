@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 148" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2=".28" y2="1">
+      <stop stop-color="#fff6e6"/><stop offset=".48" stop-color="#e0c9a0"/><stop offset="1" stop-color="#927041"/>
+    </linearGradient>
+    <linearGradient id="fold" x2="1" y2=".64">
+      <stop stop-color="#5f4931"/><stop offset=".54" stop-color="#c6a575"/><stop offset="1" stop-color="#f6ead3"/>
+    </linearGradient>
+    <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M1 0V3" stroke="#493924" stroke-width="1.15"/>
+    </pattern>
+    <pattern id="grain" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(67)">
+      <path d="M1 0V5" stroke="#493924" stroke-width=".8"/>
+    </pattern>
+    <path id="wing" d="M4 62 195 4 70 87Z"/>
+    <path id="lower" d="M83 96 195 4 139 132Z"/>
+  </defs>
+  <g stroke="#ead8b4" stroke-width="1.3">
+    <path fill="url(#fold)" d="M70 87 195 4 64 143Z"/>
+    <path fill="#826544" d="M64 143 83 96 195 4 110 112Z"/>
+    <use href="#wing" fill="url(#top)"/>
+    <use href="#lower" fill="url(#fold)"/>
+  </g>
+  <use href="#wing" fill="url(#grain)"/>
+  <use href="#lower" fill="url(#hatch)" opacity=".74"/>
+  <path fill="url(#hatch)" d="M69 90 188 10 65 140Z"/>
+  <g stroke-linecap="round" stroke="#56432e" stroke-width=".85">
+    <path d="M9 63 187 8 68 85ZM29 62 172 15 57 70M38 66 155 23M57 75 90 59M70 86 190 8 73 91M72 92 70 120 79 89"/>
+    <path d="M85 96 191 9 138 130ZM91 96 186 16 132 120M100 97 166 41 125 111M114 98 144 69M140 123 161 76"/>
+  </g>
+  <path d="M6 62 195 4 82 96 64 143M69 87 195 4 139 132 83 96" stroke="#f6e8cd" stroke-width="1.35"/>
+</svg>
